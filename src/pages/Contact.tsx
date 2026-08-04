@@ -1,5 +1,5 @@
 import { type FormEvent, useState } from 'react'
-import { IconMail, IconPhone, IconHeadset } from '../components/Icons'
+import { IconMail, IconPhone, IconHeadset, IconCheckCircle } from '../components/Icons'
 import {
   BUSINESS_NAME,
   CONTACT_EMAIL,
@@ -104,7 +104,8 @@ function Contact() {
 
           {sent && (
             <p className="contact-sent">
-              Opening your email app to send this message to {CONTACT_EMAIL}...
+              <span>Opening your email app to send this message to {CONTACT_EMAIL}...</span>
+              <IconCheckCircle className="contact-sent-icon" />
             </p>
           )}
         </form>
