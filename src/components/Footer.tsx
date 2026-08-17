@@ -36,6 +36,7 @@ function Footer() {
             <li><Link to="/terms">Terms &amp; Conditions</Link></li>
             <li><Link to="/privacy">Privacy Policy</Link></li>
             <li><Link to="/refund">Refund &amp; Cancellation</Link></li>
+            <li><Link to="/delete-account">Delete Account</Link></li>
           </ul>
         </div>
 
